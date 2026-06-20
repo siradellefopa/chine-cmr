@@ -1,0 +1,55 @@
+/* body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #008751, #ce1126);
+    height: 100vh;
+}
+
+.card {
+    border-radius: 15px;
+    border: none;
+}
+
+h3 {
+    font-weight: bold;
+    color: #fcd116; 
+}
+
+.form-control {
+    border-radius: 10px;
+}
+
+.btn-custom {
+    background: linear-gradient(90deg, #008751, #fcd116, #ce1126);
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+.link {
+    color: #008751;
+    font-weight: bold;
+}
+ */
+
+ body {
+    font-family: Arial, sans-serif;
+}
+
+.card h6 {
+    font-weight: bold;
+}
+
+.card h3 {
+    color: #008751;
+}
+
+.list-group-item {
+    border: none;
+}
